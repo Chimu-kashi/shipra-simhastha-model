@@ -89,7 +89,7 @@ shipra-simhastha-carrying-capacity/
 
 ## Authors & Context
 
-* **Lead Author:** Aashray Ajay Kashi (Roll / ID: `0808DS241002`), Data Science, IES – IPS Academy, Indore (`Navinbarod2007@gmail.com`)
+* **Lead Author:** Aashray Kashi (Roll / ID: `0808DS241002`), Data Science, IES – IPS Academy, Indore (`Navinbarod2007@gmail.com`)
 * **Co-Author:** Faijan Hussain (Roll / ID: `0808DS241042`), Data Science, IES – IPS Academy, Indore
 * **Project Group:** Group No. 227 — *Carrying Capacity Modeling and Dynamic Assimilative Capacity of the Shipra River during Extreme Mass Immersion Events: Pre-, Syn-, and Post-Simhastha Dynamics*
 ```[cite: 1, 2]
