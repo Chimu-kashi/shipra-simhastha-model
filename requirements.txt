@@ -1,0 +1,23 @@
+# Core web API (lightweight backend for the JavaScript dashboard)
+
+fastapi>=0.110.0
+
+uvicorn>=0.29.0
+
+
+
+# Data handling & numerical checks
+
+numpy>=1.26.0
+
+pandas>=2.2.0
+
+
+
+# Testing & verification (internal mass-balance and DO sag checks)
+
+pytest>=8.0.0
+
+
+
+# Note: sqlite3, math, and dataclasses are built into Python's standard library.
